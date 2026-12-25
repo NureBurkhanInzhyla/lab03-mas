@@ -1,0 +1,11 @@
+id,system,tables,format_issues,normal_form,normalization_issues,indexes,drafts,stop_reason,llm_calls,tokens,seconds
+R1,team,10,0,BCNF,4,5,2,approved,8,27154,86.84
+R1,solo,7,0,3NF / BCNF,2,7,1,single call,1,1923,59.0
+R2,team,8,0,3NF,5,5,3,max_drafts,12,42630,142.48
+R2,solo,6,0,3NF,2,6,1,single call,1,2961,129.96
+R3,team,7,0,3NF,5,5,1,approved,4,13619,348.27
+R3,solo,7,0,3NF (Third Normal Form),2,8,1,single call,1,2226,103.36
+R4,team,9,0,BCNF,5,5,2,approved,8,30691,876.63
+R4,solo,8,0,3NF / BCNF,2,11,1,single call,1,3885,163.72
+R5,team,7,0,1NF,5,5,3,max_drafts,12,45659,702.71
+R5,solo,7,0,3NF / BCNF,2,8,1,single call,1,2663,137.39
